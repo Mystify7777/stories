@@ -18,12 +18,13 @@ A curated, evidence-based library of technical books about the projects, enginee
 
 - [HaloTask Pro: The Work Between Click and Consistency](stories/halotask-pro/README.md) — an offline-first productivity application, its sync queue, account isolation, task history, Growth Tree, reminders, and authentication.
 - [CyberShield](stories/cybershield/README.md) — a cybersecurity platform covering TrustScan, AI service boundaries, incident reporting, authentication, community moderation, and operational concerns.
+- [DevLens](stories/devlens/README.md) — a framework-agnostic diagnostics engine covering event capture, dispatch, retention, inspection, and session import.
 
 ### Project research
 
 - [Public repository inventory](docs/repository-inventory.md) — a provisional discovery index, not a substitute for individual project audits.
 
-DevLens has an earlier short-form story at [stories/devlens.md](stories/devlens.md). It is not yet in the new chapter-book format and should be expanded into a full book in a later pass. Mystify Observatory remains excluded from the active story lineup while it is under development.
+The short-form [DevLens landing page](stories/devlens.md) points to the full engineering book. Mystify Observatory remains excluded from the active story lineup while it is under development.
 
 ## Book standard
 
