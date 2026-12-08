@@ -17,6 +17,7 @@ A curated, evidence-based library of technical books about the projects, enginee
 ### Engineering books
 
 - [HaloTask Pro: The Work Between Click and Consistency](stories/halotask-pro/README.md) — an offline-first productivity application, its sync queue, account isolation, task history, Growth Tree, reminders, and authentication.
+- [CyberShield](stories/cybershield/README.md) — a cybersecurity platform covering TrustScan, AI service boundaries, incident reporting, authentication, community moderation, and operational concerns.
 
 ### Project research
 
