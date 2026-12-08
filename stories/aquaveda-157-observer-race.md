@@ -71,7 +71,7 @@ Humans have spent decades inventing increasingly sophisticated asynchronous runt
 
 ## Why this is a real test-design problem
 
-Testing Library's `waitFor` is specifically intended to retry assertions until they pass, including asynchronous UI changes. React Testing Library also wraps `render` and related operations with React's `act` machinery. The important distinction here is that the test was waiting for the DOM representation, but not for its separate effect-driven observer to become synchronized with that representation. citeturn691289search8turn691289search9
+Testing Library's `waitFor` retries an assertion until it passes, including assertions about asynchronous UI changes. React's `act` API helps flush updates associated with a unit of interaction, but it does not make a separate effect-published observer interchangeable with a DOM assertion. The test was waiting for the DOM representation, but not for its separate effect-driven observer to become synchronized with that representation. See the [Testing Library async API](https://testing-library.com/docs/dom-testing-library/api-async/) and [React `act`](https://react.dev/reference/react/act).
 
 The test therefore mixed two observation mechanisms:
 
@@ -127,7 +127,7 @@ At the time of review, PR #157's CI state was:
 
 The frontend failure was therefore a CI blocker, but not evidence against the recommendation API itself.
 
-PR #158 contains the minimal test-only correction and is intended to restore the frontend verification gate before PR #157 is merged.
+PR #158 was opened with the minimal test-only correction, but GitHub records it as closed without a merge on November 13, 2026. PR #157 was subsequently merged on November 14, 2026. The available PR records do not establish whether the proposed test correction was incorporated elsewhere, so this story does not claim that it was.
 
 ## The lesson
 
