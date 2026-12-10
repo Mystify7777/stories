@@ -29,7 +29,7 @@ A startup validator should not be a list of variables that happen to exist in a 
 ## Evidence trail
 
 - [Environment parsing and validation](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/backend/src/config/env.js)
-- [Environment validation tests](https://github.com/Mystify7777/shopstock/tree/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/backend/tests)
+- [Environment validation tests](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/backend/tests/config/env.test.js)
 - [Backend foundation commit](https://github.com/Mystify7777/shopstock/commit/1eaa75d717f222504bd71f5447b9a577b66350b9)
 - [Serverless configuration boundary](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/backend/src/serverless.js)
 
