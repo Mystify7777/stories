@@ -1,23 +1,34 @@
 # Chapter 5: Jobs, Reports, and the Promise of a Finished Result
 
-TrustScan separates a job record from a completed report artifact. The architecture describes job state and progress markers in `trustscan_jobs`, while `trustscan_reports` stores the result, factors, evidence, metadata, and summary. The public API supports protected job submission and status retrieval, authenticated history, and a public read-only report endpoint.
+TrustScan separates a job record from a completed report artifact. A submitted URL creates work; a worker executes it; a persisted report records the result. The API exposes job status, authenticated history, and a public read-only report path. Those operations have different responsibilities and access rules.
 
-That separation gives the interface a lifecycle to represent. A submitted URL is not yet a completed report; the UI can poll, show progress, and then display the report. The design documents identify retries for transient external lookups, timeout guards, and crash-recovery-oriented state persistence as reliability considerations. Those statements are not all equivalent to independently verified guarantees.
+## The original lifecycle mixed reads with execution
 
-## The report-generation path
+The first asynchronous-looking implementation advanced work through status polling. A GET request could trigger mock report generation, external checks, and database writes. This made polling a side-effecting operation. It also weakened the meaning of job state: a job could be marked completed before its report had been durably created.
 
-The reviewed controller's completion path gathers passive signals, builds factor evidence, calculates score and confidence, generates a summary, and persists the report. The public route retrieves a report by identifier and exposes a read-only representation. The authenticated history endpoint is a different access path from public sharing and should not be conflated with it.
+The flaw was architectural, not merely a slow endpoint. A GET should observe state. It should not become the owner of work because a browser happens to ask for an update.
 
-The current public API reference documents:
-- `POST /api/trustscan` for protected job creation;
-- `GET /api/trustscan/:id` for protected status retrieval;
-- `GET /api/trustscan/history` for authenticated history;
-- `GET /api/trustscan/report/:id/public` for a public read-only report.
+## The worker-based lifecycle
 
-## PDF export is a rendering technique
+PR [#58](https://github.com/Mystify7777/CyberShield/pull/58), merged on December 3, 2026, moved execution into a background worker and made `GET /api/trustscan/:id` read-only. The worker atomically claims a queued job, performs the scan, builds the report, persists it idempotently, and only then marks the job completed. Ownership checks, lease/heartbeat handling, bounded retries, startup recovery, and a unique report index on `jobId` strengthen the lifecycle against duplicate execution and interrupted work.
 
-The client PDF helper dynamically imports `html2canvas` and `jsPDF`, captures the report DOM as a PNG image, and embeds that image into a PDF. That means the PDF is image-based rather than a structured document with selectable text. Layout, cross-origin assets, long-page sizing, and rendering failures can affect the output. The presence of the helper proves that an export path exists in source; it does not prove that every report exports correctly in deployed browsers.
+The intended sequence is now explicit:
 
-The known concern about report generation should therefore be tested end-to-end: submit a valid URL, poll to completion, verify the persisted report and public view, then export a long report and inspect the PDF's contents and layout. Route-level tests alone cannot validate browser rendering or live signal providers.
+1. A write request validates the URL and creates a queued job.
+2. A worker claims the job.
+3. Bounded passive checks gather evidence.
+4. The report is persisted with an idempotent job identity.
+5. The job becomes completed only after persistence succeeds.
+6. GET requests observe the job and report without starting work.
 
-**Sources:** [API reference](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/docs/engineering/API_REFERENCE.md), [TrustScan controller](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/controllers/trustScanController.js), [TrustScan report model](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/models/TrustScanReport.js), [job model](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/models/TrustScanJob.js), [PDF helper](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/client/src/utils/trustscanPdf.js), [route tests](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/tests/routes/trustscan.routes.test.js).
+The process-local worker is a deliberate intermediate design. It avoids introducing a separate queue service before the operational need is established, but it does not provide distributed coordination across multiple backend replicas. Redis-backed queueing remains a possible future evolution, not a feature to claim as deployed.
+
+## PDF export is a separate presentation boundary
+
+The client PDF helper dynamically imports `html2canvas` and `jsPDF`, captures the report DOM as an image, and embeds that image into a PDF. This is an image-based export, not a structured document with selectable text. Layout, cross-origin assets, long-page sizing, and browser rendering can affect the output. Source code proves an export path exists; only an end-to-end browser check proves that a particular deployed report exports correctly.
+
+## What “completed” must mean
+
+The lifecycle work establishes an important invariant: a completed job has a persisted report. It does not establish that every external provider is always available or that every report has complete evidence. Timeouts remain unavailable evidence, and the scoring layer must preserve that uncertainty.
+
+**Sources:** [PR #58](https://github.com/Mystify7777/CyberShield/pull/58), [merge commit a599a1a](https://github.com/Mystify7777/CyberShield/commit/a599a1a6a23c44d79f9d258b90e2ec5f312169c3), [PR #57](https://github.com/Mystify7777/CyberShield/pull/57), [PDF helper](https://github.com/Mystify7777/CyberShield/blob/main/client/src/utils/trustscanPdf.js), [Chapter 19: Polling should not own the work](19-polling-should-not-own-the-work.md).
