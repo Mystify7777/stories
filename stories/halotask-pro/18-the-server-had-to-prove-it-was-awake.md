@@ -26,8 +26,8 @@ The progression is instructive: a loading animation became an explicit readiness
 - [Launch provider and readiness evolution](https://github.com/Mystify7777/Halotask-Pro/commit/7ce4eecdfda087267b34c3c4d5814f1515ef39ae)
 - [Waiting-room and launch routing](https://github.com/Mystify7777/Halotask-Pro/commit/18c372c5f209a4eccacda73d39ad06fd89c8f25d)
 - [Calm copy and accessibility follow-up](https://github.com/Mystify7777/Halotask-Pro/commit/1f8677336e1b5f5079e786961c7568ef9d40fa51)
-- [Health endpoint and readiness hook](https://github.com/Mystify7777/Halotask-Pro/tree/0fc6b4320424e367a07a5b670dada803f9f4b100/halotasks-server/src/routes)
-- [Readiness hook and warm-up UI](https://github.com/Mystify7777/Halotask-Pro/tree/0fc6b4320424e367a07a5b670dada803f9f4b100/halotasks-client/src/launch)
+- [Health endpoint](https://github.com/Mystify7777/Halotask-Pro/blob/23531a9ffe0981f174527550dbde9cd8e3686cc3/halotasks-server/src/routes/health.routes.ts) · [Readiness hook](https://github.com/Mystify7777/Halotask-Pro/blob/23531a9ffe0981f174527550dbde9cd8e3686cc3/halotasks-client/src/hooks/useBackendReadiness.ts)
+- [Launch provider](https://github.com/Mystify7777/Halotask-Pro/blob/7ce4eecdfda087267b34c3c4d5814f1515ef39ae/halotasks-client/src/launch/LaunchProvider.tsx) · [Warm-up component](https://github.com/Mystify7777/Halotask-Pro/blob/1f8677336e1b5f5079e786961c7568ef9d40fa51/halotasks-client/src/components/BackendWarmup.tsx)
 - [Recorded cold-start constraints](https://github.com/Mystify7777/Halotask-Pro/blob/0fc6b4320424e367a07a5b670dada803f9f4b100/docs/logs.md)
 
 ### What this does not prove
