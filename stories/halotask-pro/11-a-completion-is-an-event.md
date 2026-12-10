@@ -37,7 +37,7 @@ The migration and event pipeline were tested with deterministic race, retry, and
 ### Evidence trail
 
 - [Issue #47](https://github.com/Mystify7777/Halotask-Pro/issues/47)
-- [CompletionRecord model and service](https://github.com/Mystify7777/Halotask-Pro/tree/0fc6b4320424e367a07a5b670dada803f9f4b100/halotasks-server/src/models)
+- [CompletionRecord model](https://github.com/Mystify7777/Halotask-Pro/blob/0fc6b4320424e367a07a5b670dada803f9f4b100/halotasks-server/src/models/CompletionRecord.model.ts) · [Record service](https://github.com/Mystify7777/Halotask-Pro/blob/0fc6b4320424e367a07a5b670dada803f9f4b100/halotasks-server/src/utils/completionRecords.ts)
 - [Completion transition arbitration](https://github.com/Mystify7777/Halotask-Pro/tree/0fc6b4320424e367a07a5b670dada803f9f4b100/halotasks-server/src/utils/taskCompletion.ts)
 - [Completion migration](https://github.com/Mystify7777/Halotask-Pro/tree/adfc49ab67c897697a57c261e0cbee1aed0f8f5d/halotasks-server/src/utils/completionMigration.ts)
 - [Client completion event pipeline](https://github.com/Mystify7777/Halotask-Pro/tree/0cb68833eb4e2995c6042744a77b9b28823d4270/halotasks-client/src/offline/completionEvents.ts)
