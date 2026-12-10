@@ -46,7 +46,11 @@ PR [#59](https://github.com/Mystify7777/CyberShield/pull/59), the post-deploymen
 
 ## Evidence gaps
 
-The source documents call out retries, timeouts, crash recovery, and future queue/worker infrastructure. This book does not treat those as verified guarantees unless current code and tests demonstrate them. Production health, live AI integration, real external-signal behavior, end-to-end report completion, and PDF quality were not tested during this documentation pass.
+The source documents call out retries, timeouts, and future distributed queue infrastructure. The process-local worker and its recovery behavior are implemented in current main; Redis-backed fleet-wide coordination is not. Production health, live AI integration, real external-signal behavior, end-to-end report completion, and PDF quality were not tested during this documentation pass.
+
+## Changelog freshness
+
+The repository contains more than one historical log artifact. The root `.logs` JSON snapshot still reports `lastUpdated: 2026-05-22` and is not a reliable chronology for the later work. `docs/CHANGELOG.md` identifies itself as the canonical development changelog and includes later Day 61 notes, but it does not capture the full November–December PR sequence. This book therefore supplements the changelog with merged PRs and commit history rather than treating either older log as complete. The legacy timeline in `docs/archive/logs_legacy.md` is useful historical context, not current implementation status.
 
 
 ## The wider platform is part of the engineering story
@@ -63,4 +67,4 @@ The reviewed source is not only a scanner. Its additional systems establish sepa
 
 These features should not be forced into one chapter called “miscellaneous.” They have different invariants and failure modes. The chapters explain each workflow and then connect them through shared concerns such as authorization, side effects, privacy, observability, and release verification.
 
-The same evidence rule applies across the book: the active changelog records intended changes, but a claim about current behavior should be checked against the implementation at the pinned source revision. Historical smoke reports are historical; planned infrastructure remains planned; tests not executed during this documentation pass are not described as reproduced.
+The same evidence rule applies across the book: the canonical changelog records selected development changes, but a claim about current behavior should be checked against the implementation at the pinned source revision. Historical smoke reports are historical; distributed infrastructure remains planned; tests not executed during this documentation pass are not described as reproduced.
