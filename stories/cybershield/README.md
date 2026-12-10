@@ -31,13 +31,13 @@ The engineering story is about making these distinct workflows coexist: each has
 11. [Rewards are business logic, not decoration](11-gamification-and-server-authoritative-rewards.md)
 12. [Operating the platform requires visibility](12-admin-governance-analytics-and-observability.md)
 13. [The product can be correct in one service and still fail](13-frontend-contracts-uploads-and-deployment-reality.md)
-14. [Engineering decisions and chronology](engineering-decisions.md)
-15. [The button that was there but could not be seen](14-the-button-that-was-there-but-could-not-be-seen.md)
-16. [A service URL is not necessarily a browser URL](15-a-service-url-is-not-a-browser-url.md)
-17. [When the test process would not exit](16-when-the-test-process-would-not-exit.md)
-18. [A public report needs its own data contract](17-a-public-report-needs-its-own-data-contract.md)
-19. [A URL is an outbound network request](18-a-url-is-an-outbound-network-request.md)
-20. [Polling should not own the work](19-polling-should-not-own-the-work.md)
+14. [The button that was there but could not be seen](14-the-button-that-was-there-but-could-not-be-seen.md)
+15. [A service URL is not necessarily a browser URL](15-a-service-url-is-not-a-browser-url.md)
+16. [When the test process would not exit](16-when-the-test-process-would-not-exit.md)
+17. [A public report needs its own data contract](17-a-public-report-needs-its-own-data-contract.md)
+18. [A URL is an outbound network request](18-a-url-is-an-outbound-network-request.md)
+19. [Polling should not own the work](19-polling-should-not-own-the-work.md)
+20. [Engineering decisions and chronology](engineering-decisions.md)
 
 ## System at a glance
 
