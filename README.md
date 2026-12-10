@@ -19,6 +19,7 @@ A curated, evidence-based library of technical books about the projects, enginee
 - [HaloTask Pro: The Work Between Click and Consistency](stories/halotask-pro/README.md) — an offline-first productivity application, its sync queue, account isolation, task history, Growth Tree, reminders, and authentication.
 - [CyberShield](stories/cybershield/README.md) — a cybersecurity platform covering TrustScan, AI service boundaries, incident reporting, authentication, community moderation, and operational concerns.
 - [DevLens](stories/devlens/README.md) — a framework-agnostic diagnostics engine covering event capture, dispatch, retention, inspection, and session import.
+- [ShopStock: The Ledger Must Tell the Truth](stories/shopstock/README.md) — an offline-first stock register, immutable stock history, transactional inventory changes, synchronization boundaries, product metadata, and the trade-offs behind a small-shop workflow.
 
 ### Project research
 
