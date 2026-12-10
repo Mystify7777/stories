@@ -1,6 +1,35 @@
 # Chapter 3: TrustScan, Useful Evidence Without Intrusive Scanning
 
-TrustScan starts with a URL and aims to produce a report a non-specialist can inspect. Its documented pipeline is: normalize the target, create a job, poll status, run passive checks in the completion path, persist the results, then present a scorecard and explanation. Users can view authenticated history and a public read-only report.
+TrustScan starts with a URL and aims to produce a report a non-specialist can inspect. Its current pipeline validates and normalizes the target, creates a job, lets a background worker execute bounded passive checks, persists the report, and then exposes status and report retrieval. Status polling is read-only. Users can view authenticated history and a public read-only report.
+
+The signal families are deliberately varied:
+
+- **TLS and certificate state:** transport-security evidence.
+- **HTTP security headers:** browser-facing hardening signals.
+- **DNS and domain intelligence:** resolution and available registration/infrastructure context.
+- **Public reputation:** whether an external reputation source has a listing for the target.
+
+The controller converts raw signal outputs into factor objects and evidence events, then persists a report with the score, verdict, confidence, factors, summary, timing, and scan metadata. The UI has dedicated components for confidence, evidence timeline, headers, reputation, domain details, score ring, and report actions. The architecture is therefore not just a score calculation. It has a data path intended to show the evidence behind that score.
+
+## A lifecycle with a real limitation
+
+The original implementation advanced the job from the status-polling path, so GET did more than read state. That design was replaced by PR [#58](https://github.com/Mystify7777/CyberShield/pull/58): a background worker now owns execution, while GET status retrieval is read-only. A job becomes completed only after its report has been persisted. The worker uses atomic claims, ownership-checked transitions, idempotent report upserts, bounded retries, and startup recovery. The current worker is process-local; a distributed queue remains a separate scaling decision.
+
+```mermaid
+flowchart TD
+  A[Submit URL] --> B[Validate and normalize]
+  B --> C[Create TrustScan job]
+  C --> W[Background worker claims job]
+  W --> F[Run bounded passive signals]
+  F --> G[Build factors and evidence]
+  G --> H[Score and confidence]
+  H --> I[Persist report idempotently]
+  I --> J[Mark job completed]
+  D[Client polls read-only status] --> J
+  J --> K[Render result, history, share, export]
+```Chapter 3: TrustScan, Useful Evidence Without Intrusive Scanning
+
+TrustScan starts with a URL and aims to produce a report a non-specialist can inspect. Its current pipeline validates and normalizes the target, creates a job, lets a background worker execute bounded passive checks, persists the report, and then exposes status and report retrieval. Status polling is read-only. Users can view authenticated history and a public read-only report.
 
 The signal families are deliberately varied:
 
