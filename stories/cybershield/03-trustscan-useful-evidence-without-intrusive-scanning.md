@@ -13,7 +13,7 @@ The controller converts raw signal outputs into factor objects and evidence even
 
 ## A lifecycle with a real limitation
 
-The docs describe a job lifecycle of queued, running, completed, or failed. The implementation creates a job and advances it when the status endpoint is polled; the dedicated worker is a planned future change. That design can make the user-facing interaction asynchronous without yet providing independent background execution. Polling is doing more than reading status in the current implementation.
+The original implementation advanced the job from the status-polling path, so GET did more than read state. That design was replaced by PR [#58](https://github.com/Mystify7777/CyberShield/pull/58): a background worker now owns execution, while GET status retrieval is read-only. A job becomes completed only after its report has been persisted. The worker uses atomic claims, ownership-checked transitions, idempotent report upserts, bounded retries, and startup recovery. The current worker is process-local; a distributed queue remains a separate scaling decision.
 
 ```mermaid
 flowchart TD
@@ -35,6 +35,6 @@ The policy says prohibited targets must be rejected before execution, scans must
 
 ## Caching and deduplication
 
-The controller includes a ten-minute in-memory report cache keyed by a lowercased URL and uses persisted report/job lookups as part of the scan flow. The changelog also records a five-scans-per-hour user limit and duplicate scan deduplication. An in-memory cache is process-local: it does not become shared coordination across multiple server instances simply because it has a TTL. That distinction matters when describing reliability and scaling.
+The report path reuses signal-cache data without confusing a cache hit with the identity or completion state of a particular job. PR #58 added cache-isolation coverage and unique report persistence by job ID. PR #57 added process-local scan and outbound-operation limits, an aggregate deadline, cancellation, and response-size bounds. These are per-process controls, not distributed coordination across multiple server instances.
 
 **Sources:** [TrustScan architecture](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/docs/engineering/TRUSTSCAN_ARCHITECTURE.md), [policy](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/docs/security/TRUSTSCAN_POLICY.md), [controller](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/controllers/trustScanController.js), [TrustScan routes](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/routes/trustScanRoutes.js), [report UI](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/client/src/pages/trustscan/TrustScanReport.jsx), [changelog](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/docs/CHANGELOG.md).
