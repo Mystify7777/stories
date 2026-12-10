@@ -45,5 +45,5 @@ The PR summary records backend coverage for authorization, bounds, DTO privacy, 
 
 - [PR #312](https://github.com/Mystify7777/aquaveda-v2/pull/312)
 - [Issue #304](https://github.com/Mystify7777/aquaveda-v2/issues/304)
-- [ADR-0007 grant model](https://github.com/Mystify7777/aquaveda-v2/tree/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/adr)
+- [ADR-0007 grant model](https://github.com/Mystify7777/aquaveda-v2/blob/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/adr/ADR-0002-backend-architecture.md)
 - [Decision register](https://github.com/Mystify7777/aquaveda-v2/blob/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/architecture/decision-register.md)
