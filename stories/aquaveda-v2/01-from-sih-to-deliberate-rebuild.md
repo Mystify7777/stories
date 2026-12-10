@@ -56,6 +56,6 @@ This is an architecture and product evolution account. It does not claim that th
 
 - [SIH Problem Statement 1690 proposal](https://github.com/Mystify7777/aquaveda-v2) (historical project origin; original proposal supplied separately)
 - [Product invariants](https://github.com/Mystify7777/aquaveda-v2/blob/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/vision/product-invariants.md)
-- [ADR-0002: Express backend boundary](https://github.com/Mystify7777/aquaveda-v2/tree/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/adr)
-- [ADR-0007 remediation grants](https://github.com/Mystify7777/aquaveda-v2/tree/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/adr)
+- [ADR-0002: Express backend boundary](https://github.com/Mystify7777/aquaveda-v2/blob/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/adr/ADR-0002-backend-architecture.md)
+- [ADR-0007 remediation grants](https://github.com/Mystify7777/aquaveda-v2/blob/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/adr/ADR-0007-remediation-authorization.md)
 - [Decision register](https://github.com/Mystify7777/aquaveda-v2/blob/106ad4e452f028bc1e2f9d61f7a73210e57bec10/docs/architecture/decision-register.md)
