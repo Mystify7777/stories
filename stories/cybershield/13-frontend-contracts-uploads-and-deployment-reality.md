@@ -24,7 +24,9 @@ Validation still needs to be connected to storage lifecycle behavior. A successf
 
 The deployment guide's sequence is backend, AI service, frontend configuration, then frontend deployment. It recommends checking health/version/uptime, verifying the backend can reach AI, testing authenticated report listing, confirming rate limits, and reviewing logs for secret exposure. These checks cover service connectivity and critical paths, but they should be supplemented with an end-to-end scenario that exercises the actual user journey.
 
-That historical description is stale. PR #58 moved TrustScan execution into a process-local background worker, made status GET read-only, and added atomic claims, idempotent report persistence, bounded retries, and startup recovery. A Redis-backed distributed queue remains future work; the in-process worker is now implemented. The deployment fixes in PRs #42, #48, and #51 also demonstrate why browser API paths, internal AI service URLs, and uploaded-asset routes must be treated as separate configuration contracts.
+## TrustScan execution changed after the original review
+
+The earlier source review described TrustScan execution as controller-driven during status polling. That description is now historical. PR #58 moved execution into a process-local background worker, made status GET read-only, and added atomic claims, idempotent report persistence, bounded retries, and startup recovery. A Redis-backed distributed queue remains future work; the in-process worker is implemented. The deployment fixes in PRs #42, #48, and #51 also demonstrate why browser API paths, internal AI service URLs, and uploaded-asset routes must be treated as separate configuration contracts.
 
 ## The release question
 
