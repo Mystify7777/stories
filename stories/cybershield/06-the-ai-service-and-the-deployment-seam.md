@@ -8,7 +8,7 @@ This is a transparent heuristic, not a trained language model. The confidence va
 
 The Express adapter posts `{ text }` to `${AI_SERVICE_URL}/api/predict` and returns the service response. The FastAPI route validates the body through a Pydantic model and calls the predictor. The two service boundaries are straightforward; deployment configuration is where a working local request can fail after deployment.
 
-The backend environment example uses a local AI service address for development. In a split deployment, localhost means the backend's own runtime, not the separate AI service. The deployment guide says to configure `AI_SERVICE_URL` and verify backend-to-AI connectivity. The story should not claim that this is currently healthy without a live request from the deployed backend.
+A production incident made this boundary concrete. The Vercel client lacked `VITE_AI_SERVICE_URL`, so browser code fell back to `http://localhost:8000` and the app shell's warm-up request failed. The AI page already called the Express proxy. PR [#42](https://github.com/Mystify7777/CyberShield/pull/42) removed the browser-side AI URL and warm-up request, routed browser traffic through `/api/ai/predict`, and kept `AI_SERVICE_URL` as backend-only configuration. This fixed the browser-to-service boundary; backend-to-AI reachability still depends on the deployed Render environment being configured correctly.
 
 ## What should be verified
 
@@ -21,3 +21,6 @@ The backend environment example uses a local AI service address for development.
 The backend's error path currently catches the adapter failure and returns a server error. This provides a failure response, but the public route and frontend still need integration verification to establish the complete user experience.
 
 **Sources:** [Predictor](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/ai-service/app/services/predictor.py), [FastAPI route](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/ai-service/app/routes/predict.py), [Express AI adapter](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/services/aiService.js), [AI controller](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/server/src/controllers/aiController.js), [deployment guide](https://github.com/Mystify7777/CyberShield/blob/740a612024491ecfb0df19f869a02be68d2f55b7/docs/ops/DEPLOYMENT.md).
+
+
+The later URL work reinforced the same principle: browser API paths, internal service URLs, and uploaded-asset paths are separate contracts. See [Chapter 15](15-a-service-url-is-not-a-browser-url.md) for the AI routing and asset-delivery incidents.
