@@ -12,7 +12,7 @@ The Add Stock screen already handled transaction metadata: quantity, cost per un
 
 The roadmap therefore treated product metadata as a separate capability track. Issue #33 required each field to be checked against the end-to-end contract before exposing it. It also preserved dirty-only updates and explicitly excluded expiry-lot work.
 
-The later #33A work added a pure form model and validation rules. It supported sparse edit patches, consistent field messages, cost coverage, and latest-state updates. The screen work followed those rules rather than becoming the place where domain behavior was invented.
+The later #33A slice 4a added a pure form model and validation rules. It supported sparse edit patches, consistent field messages, cost coverage, and latest-state updates. The product-form screen was a separate 4b slice; at the pinned source revision for this book, that screen patch was still being reviewed and is not represented as shipped here.
 
 ## The visual language followed the actual user
 
@@ -31,7 +31,7 @@ That distinction matters when presenting project status. A polished form does no
 - [Issue #33: product metadata forms](https://github.com/Mystify7777/shopstock/issues/33)
 - [Phase 7 design and scope transfer](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/docs/PROGRESS.md)
 - [Architecture and product requirements](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/docs/ARCHITECTURE.md)
-- [Product detail milestone](https://github.com/Mystify7777/shopstock/commit/b4aa6c77763016e03b8eba4077c56d3bb20b6121)
+- [Product form rules and validation milestone](https://github.com/Mystify7777/shopstock/commit/6b271e1f40016d42eaa7e208b5c076e4a040f1c7)
 
 ## What remains open
 
