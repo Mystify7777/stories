@@ -14,7 +14,7 @@ The changelog also describes defensive upload handling: generated filenames, ext
 
 The TrustScan route suite uses Vitest, Supertest, and mocks for models and external signal functions. It can verify route logic and response contracts under controlled inputs, but mocks do not prove live DNS, TLS, reputation-service behavior, production environment variables, or browser PDF rendering. Later PRs added focused regressions for SSRF target policy, DNS pinning, redirects, bounded outbound execution, public-report allowlisting, worker claiming, read-only polling, and report idempotency.
 
-The README reports 55 backend tests passing, and a CI workflow exists for server tests. This review did not run tests or inspect a fresh workflow result, so the count remains a repository claim rather than a reproduced result.
+An earlier source README reported 55 backend tests passing, and a CI workflow exists for server tests. Later PRs added substantial regression coverage, including auth, diagnostics, SSRF, outbound bounds, public report privacy, and worker lifecycle tests. This documentation pass did not rerun the current suite, so 55 is a historical repository claim, not a current test count.
 
 The checked-in smoke script calls the configured backend base URL and checks guest/failure paths such as health, version, public feeds, and AI prediction. The testing guide separately requires manual user/admin scenarios and TrustScan scenarios, including malformed URLs, denied targets, status transitions, slow polling, public reports, and PDF export. A smoke suite is not a substitute for those flows.
 
