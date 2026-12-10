@@ -6,7 +6,7 @@ CyberShield is a multi-service cybersecurity awareness and trust platform. Trust
 
 The engineering story is about making these distinct workflows coexist: each has different inputs, trust boundaries, failure modes, and evidence requirements. A risk score is not certainty; a client-side success state is not a server-side guarantee; and a feature listed in a README is not proof that its deployed integration works.
 
-> **Evidence boundary:** This book reviews public source at [revision `740a612024491ecfb0df19f869a02be68d2f55b7`](https://github.com/Mystify7777/CyberShield/commit/740a612024491ecfb0df19f869a02be68d2f55b7). README and product documents describe intent; code and tests are used to check what is actually present. This documentation pass did not run tests, exercise the live services, or independently verify deployment health. The repository remains unchanged.
+> **Evidence boundary:** The initial source review was pinned to [revision `740a612024491ecfb0df19f869a02be68d2f55b7`](https://github.com/Mystify7777/CyberShield/commit/740a612024491ecfb0df19f869a02be68d2f55b7). This history expansion additionally checked CyberShield main through [revision `a599a1a6a23c44d79f9d258b90e2ec5f312169c3`](https://github.com/Mystify7777/CyberShield/commit/a599a1a6a23c44d79f9d258b90e2ec5f312169c3), including the merged PRs through #58. PR #59 remains open. The review inspected source, changelog, archived notes, commits, and PR records; it did not execute a fresh full test run or certify current production health.
 
 ## Contents
 
@@ -32,6 +32,12 @@ The engineering story is about making these distinct workflows coexist: each has
 12. [Operating the platform requires visibility](12-admin-governance-analytics-and-observability.md)
 13. [The product can be correct in one service and still fail](13-frontend-contracts-uploads-and-deployment-reality.md)
 14. [Engineering decisions and chronology](engineering-decisions.md)
+15. [The button that was there but could not be seen](14-the-button-that-was-there-but-could-not-be-seen.md)
+16. [A service URL is not necessarily a browser URL](15-a-service-url-is-not-a-browser-url.md)
+17. [When the test process would not exit](16-when-the-test-process-would-not-exit.md)
+18. [A public report needs its own data contract](17-a-public-report-needs-its-own-data-contract.md)
+19. [A URL is an outbound network request](18-a-url-is-an-outbound-network-request.md)
+20. [Polling should not own the work](19-polling-should-not-own-the-work.md)
 
 ## System at a glance
 
@@ -57,13 +63,13 @@ flowchart TD
   SCORE --> UI[Report, history, public view, PDF export]
 ```
 
-The diagram shows the main product boundaries, not a claim that every integration is healthy in production. The dedicated TrustScan worker and Redis-backed queue described in architecture documents remain planned in the reviewed source.
+The diagram shows the main product boundaries, not a claim that every integration is healthy in production. TrustScan now uses a process-local background worker; a Redis-backed distributed queue remains unimplemented.
 
 ## How to read the book
 
 - **TrustScan** receives the deepest technical treatment because its signal collection, scoring, job lifecycle, and report artifacts are the current V3 focus.
 - **The wider platform** is covered on its own terms: incident reports and privacy, account/session security, community moderation, game reward integrity, admin controls, analytics, uploads, and deployment seams.
-- **Implementation and intention are separated.** Planned workers, queues, retries, and future product capabilities are not presented as implemented features.
+- **Implementation and intention are separated.** The process-local TrustScan worker, SSRF protections, outbound bounds, and public report DTO are implemented through merged PRs #55–#58. A distributed queue and the post-deployment smoke suite are not yet complete.
 - **Verification claims are bounded.** The source README reports 55 backend tests passing, but this documentation pass did not rerun them. Historical smoke failures are identified as historical, not as current production status.
 
 ## Review status
@@ -78,6 +84,7 @@ This remains a **draft for technical and editorial review**. Priority verificati
 - Test server-authoritative game answers and reward updates under duplicate requests and partial failures.
 - Compare the documented security hardening with current code and test results.
 - Verify the live deployment separately from source-level behavior.
+- Configure the dedicated smoke account and stable asset fixtures required by open PR #59 before treating post-deployment authenticated smoke checks as operational.
 
 ## Primary source links
 
