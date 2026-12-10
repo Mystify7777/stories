@@ -1,23 +1,23 @@
 # Repository Inventory
 
-**Status:** First-pass inventory; classifications are provisional.  
-**Scope:** Public repositories owned by `Mystify7777` visible in the GitHub inventory on 2026-10-13.  
+**Status:** Discovery inventory updated 2026-12-10; classifications remain provisional where noted.  
+**Scope:** Public repositories owned by `Mystify7777` visible in the GitHub inventory on 2026-10-13, with documentation progress updated where verified.  
 **Privacy:** Private repositories are excluded entirely. This document intentionally contains no private repository names or details.
 
-This is a discovery index, not a claim that every repository has received a complete code or history audit. Descriptions and root structure have been checked for selected repositories; remaining claims must be verified before their books are considered complete.
+This is a discovery and evidence-status index, not a claim that every repository has received a complete code or history audit. The notes below distinguish projects with existing books from repositories that still need source review.
 
 ## Priority A: detailed engineering books
 
-These repositories appear to contain substantial applications or reusable engineering systems. Each book should explain the problem, architecture, important decisions, implementation evidence, testing, deployment, limitations, and evolution. Each project gets its own folder, with its overview and contents in README.md and each chapter in a separate Markdown file.
+These repositories contain substantial applications or reusable engineering systems. Each book should explain the problem, architecture, important decisions, implementation evidence, testing, deployment, limitations, and evolution. Each project gets its own folder, with an overview/contents page and separate chapter files.
 
-| Repository | Initial classification | First-pass evidence / next verification |
+| Repository | Initial classification | Current documentation status / next verification |
 |---|---|---|
-| [DevLens](https://github.com/Mystify7777/devlens) | Embeddable developer diagnostics toolkit | Existing short-form story is an initial research draft, not a complete book. Re-audit source, tests, ADRs, and history before expanding it into chapters. |
-| [HaloTask Pro](https://github.com/Mystify7777/Halotask-Pro) | Offline-first productivity application | Initial chapter-book draft exists in [stories/halotask-pro/](../stories/halotask-pro/README.md). Source review covered offline queueing, session binding, history reconciliation, Growth Tree authority, reminders, authentication, and relevant tests. No tests were executed during this writing pass; production behavior remains unverified. |
-| [CyberShield](https://github.com/Mystify7777/CyberShield) | Cybersecurity and trust-analysis platform | Includes client, server, AI service, scripts, and extensive docs. Investigate TrustScan report generation and AI service configuration against current code. |
-| [AquaVeda v2](https://github.com/Mystify7777/aquaveda-v2) | Civic/environmental intelligence platform | Architecture, ADRs, server, frontend, and tests exist. Document implemented scope separately from planned domain functionality. |
-| [StockSphere](https://github.com/Mystify7777/StockSphere) | Multi-tenant inventory platform | Java/Spring backend, frontend, and docs. Verify implemented inventory, tenant boundaries, API, tests, and deployment. |
-| [ShopStock](https://github.com/Mystify7777/shopstock) | Offline-first small-shop inventory application | Product and architecture docs define the intended system. Separate scaffold/planned work from verified implementation. |
+| [AquaVeda v2](https://github.com/Mystify7777/aquaveda-v2) | Civic water and environmental intelligence platform | [Engineering book started](../stories/aquaveda-v2/README.md), pinned to source revision `106ad4e` (2026-12-08). Covers product/architecture evolution, Knowledge metadata and discovery benchmark, durable governance audit, revision persistence/migration, inline-image security gate, and grant-recipient lookup. Existing focused stories for #145, #151, #152, #157, #186 and #224 are linked from the book. Production migrations and the Cloudinary capability gate remain explicitly unverified/blocked. |
+| [DevLens](https://github.com/Mystify7777/devlens) | Embeddable developer diagnostics toolkit | Chapter-based book exists in [stories/devlens/](../stories/devlens/README.md). It is a documentation draft with source revision and verification limits recorded; re-audit current source before treating it as publication-final. |
+| [HaloTask Pro](https://github.com/Mystify7777/Halotask-Pro) | Offline-first productivity application | Chapter-based book exists in [stories/halotask-pro/](../stories/halotask-pro/README.md), including chapters 11–18 added December 10. Historical test/CI claims are attributed to project evidence; current production behavior and remaining concurrency questions are not generalized beyond that evidence. |
+| [CyberShield](https://github.com/Mystify7777/CyberShield) | Cybersecurity and trust-analysis platform | Chapter-based draft exists in [stories/cybershield/](../stories/cybershield/README.md). Planned TrustScan worker/Redis queue and verification gaps remain labeled as such; fresh end-to-end review is still needed before publication. |
+| [ShopStock](https://github.com/Mystify7777/shopstock) | Offline-first small-shop inventory application | 13-chapter engineering book exists in [stories/shopstock/](../stories/shopstock/README.md), added December 10. It distinguishes shipped behavior from open inbound-sync, recovery, and expiry-lot work. |
+| [StockSphere](https://github.com/Mystify7777/StockSphere) | Multi-tenant inventory platform | Java/Spring backend, frontend, and docs. Verify implemented inventory, tenant boundaries, API, tests, and deployment before drafting. |
 | [SafeTap](https://github.com/Mystify7777/SafeTap) | QR-based emergency response PWA | README describes the product concept. Verify what is implemented versus proposed, especially AI and live-response behavior. |
 | [Components](https://github.com/Mystify7777/Components) | Reusable React components / monorepo | Has apps, packages, design-system rules, and workspace configuration. Inspect package boundaries and actual component maturity. |
 | [Stardust Typer](https://github.com/Mystify7777/Stardust-Typer) | React arcade typing game | README and planning files exist. Verify gameplay, online leaderboard claims, and current completeness. |
@@ -59,14 +59,14 @@ Prefer a concise collection-level overview or grouped learning timeline over a f
 | [Insights](https://github.com/Mystify7777/Insights) | Collection of web-development projects |
 | [Codeveda](https://github.com/Mystify7777/Codeveda) | Internship project collection |
 | [Leetcode](https://github.com/Mystify7777/Leetcode) | Data-structures-and-algorithms solutions |
-| [AquaVeda](https://github.com/Mystify7777/AquaVeda) | Original SIH 2024 team project; document historical scope and team attribution |
-| [AquaVeda2](https://github.com/Mystify7777/AquaVeda2) | Intermediate/legacy AquaVeda iteration; determine its relationship to AquaVeda v2 |
+| [AquaVeda](https://github.com/Mystify7777/AquaVeda) | Original SIH 2024 team project; historical scope and team attribution belong in a lineage chapter, not as a claim of sole ownership. |
+| [AquaVeda2](https://github.com/Mystify7777/AquaVeda2) | Intermediate/legacy AquaVeda iteration; exact repository lineage still needs a commit-level comparison with AquaVeda and AquaVeda v2. |
 | [swasthyasaathi](https://github.com/Mystify7777/swasthyasaathi) | Web application; inspect README, source, and provenance before classification |
 | [Testrun](https://github.com/Mystify7777/Testrun) | Large mixed collection/possible aggregation; inspect provenance and duplication before documenting |
 
 ## Cross-repository questions
 
-1. **AquaVeda lineage:** establish the relationship between AquaVeda, AquaVeda2, and AquaVeda v2 using repository history and the v2 ADRs.
+1. **AquaVeda lineage:** establish the relationship between AquaVeda, AquaVeda2, and AquaVeda v2 using repository history and source evidence. The v2 book records the SIH origin and rebuild philosophy but does not claim a complete commit-level lineage audit.
 2. **Contribution attribution:** distinguish original repositories, forks, cohort contributions, and team projects.
 3. **Documentation freshness:** compare README claims with source, tests, CI, deployment configuration, and current issue/PR state.
 4. **Secrets and privacy:** exclude credentials and sensitive data from all published books. Flag exposed credentials for the owner without copying them into public documentation.
@@ -75,20 +75,19 @@ Prefer a concise collection-level overview or grouped learning timeline over a f
 
 ## Recommended documentation order
 
-1. DevLens — expand the existing short-form story into a chapter-based book.
-2. HaloTask Pro — offline-first state, sync, and recovery.
-3. CyberShield — service boundaries, TrustScan, AI integration, and report generation.
-4. AquaVeda v2 — architecture decisions, auth foundation, and staged domain implementation.
-5. StockSphere and ShopStock — compare enterprise-style inventory design with offline-first small-shop constraints.
-6. SafeTap, Components, and Stardust Typer — after implementation-status verification.
-7. Collaborative repositories — contribution-first narratives backed by PR/commit evidence.
-8. Learning collections — concise summaries and timeline, not inflated standalone books.
+1. AquaVeda v2 — expand and review the new book against source history; resolve the remaining AquaVeda/AquaVeda2 lineage question separately.
+2. DevLens — review the existing chapter-based draft against current source and verification evidence.
+3. CyberShield — fresh TrustScan, service-boundary, and end-to-end verification.
+4. StockSphere — verify implementation and tenant boundaries before drafting.
+5. SafeTap, Components, and Stardust Typer — after implementation-status verification.
+6. Collaborative repositories — contribution-first narratives backed by PR/commit evidence.
+7. Learning collections — concise summaries and timeline, not inflated standalone books.
 
 Mystify Observatory is intentionally omitted from this sequence until its agreed implementation threshold is met.
 
 ## Inventory limitations
 
-- Repository classification is based on first-pass metadata, README, and selected root-directory inspection.
+- Repository classification began with first-pass metadata, README, and selected root-directory inspection; this update changes documentation status only where a book/PR was directly verified.
 - This document does not claim that all source code, commit histories, workflows, deployments, or tests have been audited.
 - Categories are working hypotheses and may change after deeper inspection.
 - Private repositories are outside the public documentation scope and must not appear in public books, indexes, examples, or derived summaries.

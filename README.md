@@ -16,6 +16,7 @@ A curated, evidence-based library of technical books about the projects, enginee
 
 ### Engineering books
 
+- [AquaVeda v2: Building a Civic Water Platform Without Guessing](stories/aquaveda-v2/README.md) — the SIH-origin product's deliberate rebuild, Knowledge discovery and metadata, query measurement, governance audit durability, immutable revisions, asset security constraints, and remediation-grant identity boundaries.
 - [HaloTask Pro: The Work Between Click and Consistency](stories/halotask-pro/README.md) — an offline-first productivity application, its sync queue, account isolation, task history, Growth Tree, reminders, and authentication.
 - [CyberShield](stories/cybershield/README.md) — a cybersecurity platform covering TrustScan, AI service boundaries, incident reporting, authentication, community moderation, and operational concerns.
 - [DevLens](stories/devlens/README.md) — a framework-agnostic diagnostics engine covering event capture, dispatch, retention, inspection, and session import.
@@ -23,9 +24,9 @@ A curated, evidence-based library of technical books about the projects, enginee
 
 ### Project research
 
-- [Public repository inventory](docs/repository-inventory.md) — a provisional discovery index, not a substitute for individual project audits.
+- [Public repository inventory](docs/repository-inventory.md) — a discovery index and evidence-status tracker, not a substitute for individual project audits.
 
-The short-form [DevLens landing page](stories/devlens.md) points to the full engineering book. Mystify Observatory remains excluded from the active story lineup while it is under development.
+The short-form [DevLens landing page](stories/devlens.md) points to the full engineering book. Focused AquaVeda incident stories are linked from the AquaVeda v2 book rather than duplicated there. Mystify Observatory remains excluded from the active story lineup while it is under development.
 
 ## Book standard
 
