@@ -70,7 +70,7 @@ The diagram shows the main product boundaries, not a claim that every integratio
 - **TrustScan** receives the deepest technical treatment because its signal collection, scoring, job lifecycle, and report artifacts are the current V3 focus.
 - **The wider platform** is covered on its own terms: incident reports and privacy, account/session security, community moderation, game reward integrity, admin controls, analytics, uploads, and deployment seams.
 - **Implementation and intention are separated.** The process-local TrustScan worker, SSRF protections, outbound bounds, and public report DTO are implemented through merged PRs #55–#58. A distributed queue and the post-deployment smoke suite are not yet complete.
-- **Verification claims are bounded.** The source README reports 55 backend tests passing, but this documentation pass did not rerun them. Historical smoke failures are identified as historical, not as current production status.
+- **Verification claims are bounded.** An earlier source README reported 55 backend tests; later PRs added further coverage, but this review did not rerun the current suite. Historical smoke failures are identified as historical, not as current production status.
 
 ## Review status
 
