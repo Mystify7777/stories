@@ -20,6 +20,9 @@ This book follows the public repository's documentation, source, tests, issues, 
 8. [The Form Cannot Promise What the Domain Cannot Keep](08-the-form-cannot-promise-what-the-domain-cannot-keep.md)
 9. [The Layout That Failed at 200 Percent Text](09-the-layout-that-failed-at-200-percent-text.md)
 10. [A Passing Test Has an Environment](10-a-passing-test-has-an-environment.md)
+11. [An Error Code Can Be Inherited](11-an-error-code-can-be-inherited.md)
+12. [Configuration Values Have Shapes](12-configuration-values-have-shapes.md)
+13. [The Backend Learned to Cold-Start](13-the-backend-learned-to-cold-start.md)
 
 ## Architecture at a glance
 
