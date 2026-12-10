@@ -32,7 +32,7 @@ That division prevents a generic metadata update from becoming an alternate rout
 
 - [Architecture: StockEvent and reversal model](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/docs/ARCHITECTURE.md)
 - [Phase 5 progress and backend contract](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/docs/PROGRESS.md)
-- [StockEvent repository tests for quantity consistency, reversals, rollback, and queue entries](https://github.com/Mystify7777/shopstock/commit/f686f21614f86598965689d2f5e6cd6737ecd0e9)
+- [Phase 5D/5E backend implementation: idempotency-first quantity mutation and reversal validation](https://github.com/Mystify7777/shopstock/commit/c7ecc26f31dbe3cb04e75c9abf780975d97410ba)
 - [Backend Phase 5 implementation history](https://github.com/Mystify7777/shopstock/commits/master)
 
 ## What remains difficult
