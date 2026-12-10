@@ -40,9 +40,9 @@ The correct result may be a conditional layout rather than a universal fixed com
 
 ## Evidence trail
 
+- [R6 Product Detail redesign commit](https://github.com/Mystify7777/shopstock/commit/4f065939601c0e0774b53082239144ccf13337fb)
 - [Phase 7 R6 design and browser findings](https://github.com/Mystify7777/shopstock/blob/6b271e1f40016d42eaa7e208b5c076e4a040f1c7/docs/PROGRESS.md)
-- [Product detail milestone](https://github.com/Mystify7777/shopstock/commit/b4aa6c77763016e03b8eba4077c56d3bb20b6121)
-- [Source repository](https://github.com/Mystify7777/shopstock/tree/6b271e1f40016d42eaa7e208b5c076e4a040f1c7)
+- [Source repository at the reviewed revision](https://github.com/Mystify7777/shopstock/tree/6b271e1f40016d42eaa7e208b5c076e4a040f1c7)
 
 ## Verification boundary
 
