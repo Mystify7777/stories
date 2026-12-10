@@ -46,3 +46,9 @@ AquaVeda's SIH proposal described a broad platform vision: water-conservation kn
 The v2 implementation is a deliberate rebuild. It preserves useful domain intent while replacing legacy implementation choices. The project also keeps architecture extensible without turning the present product into a generic environmental platform.
 
 The most useful recurring pattern across the book is restraint: do not invent authority, metadata, history, delivery guarantees, or production capabilities that the system cannot actually prove.
+
+## Candidates intentionally not promoted to stories yet
+
+- **#291 — absolute session expiry and automatic refresh:** merged on December 6, but the full implementation and failure-path history were not audited deeply enough in this pass to write a defensible chapter.
+- **#305 — reproducible Docker Compose development stack:** still open at review time. Its local MongoDB replica-set topology, local HTTPS, and production-deployment isolation may warrant a story after merge and source review.
+- **#294 — Admin directory boundary and session-refresh coordination patch:** excluded because the reviewed patch was not established as merged source history. Its findings should be revisited against the final merged implementation, if/when it lands.
