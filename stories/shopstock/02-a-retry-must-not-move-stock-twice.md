@@ -18,7 +18,7 @@ Over-removal is different. If the client requested more than the quantity it con
 
 ## One transaction, several invariants
 
-A stock mutation coordinates more than one document. The backend transaction performs the idempotency lookup, verifies product ownership, checks expected quantity, validates reversal rules, calculates applied quantity, inserts the event, updates the product projection, and updates the original event's reversal marker when needed.
+A stock mutation coordinates more than one document. The backend transaction performs the idempotency lookup, verifies product ownership, validates reversal rules, applies the REMOVE-specific quantity-consistency rule, calculates applied quantity, inserts the event, updates the product projection, and updates the original event's reversal marker when needed.
 
 The transaction matters because a partial result would be dangerous. An event without its quantity projection update would make history and visible stock disagree. A quantity update without its event would make the change unauditable. A reversal marker without the reversal event would leave an incomplete history.
 
