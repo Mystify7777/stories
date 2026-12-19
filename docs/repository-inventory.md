@@ -1,6 +1,6 @@
 # Repository Inventory
 
-**Status:** Discovery inventory updated 2026-12-10; classifications remain provisional where noted.  
+**Status:** Discovery inventory updated 2026-12-20; classifications remain provisional where noted.  
 **Scope:** Public repositories owned by `Mystify7777` visible in the GitHub inventory on 2026-10-13, with documentation progress updated where verified.  
 **Privacy:** Private repositories are excluded entirely. This document intentionally contains no private repository names or details.
 
@@ -22,11 +22,11 @@ These repositories contain substantial applications or reusable engineering syst
 | [Components](https://github.com/Mystify7777/Components) | Reusable React components / monorepo | Has apps, packages, design-system rules, and workspace configuration. Inspect package boundaries and actual component maturity. |
 | [Stardust Typer](https://github.com/Mystify7777/Stardust-Typer) | React arcade typing game | README and planning files exist. Verify gameplay, online leaderboard claims, and current completeness. |
 
-## Deferred: projects still in active development
+## Development-stage research
 
-A project book should not be published merely because its architecture is interesting or its repository is public. **Mystify Observatory is excluded from the active story lineup while it remains in development.** Reconsider it only after its implementation reaches an explicitly agreed completion threshold and the book can be based on a fresh source-and-test review. The threshold has not yet been specified.
+A project book should not be presented as publication-ready merely because its architecture is interesting or its repository is public. Mystify Observatory remains an active development project, not a production-ready portfolio. At the owner's request, a source-pinned, development-stage engineering book now exists at [stories/mystify-observatory/](../stories/mystify-observatory/README.md) so the work can inform future evidence-backed Engineer investigations.
 
-The earlier Observatory story was a preliminary research draft, not a publication-ready book; it has been removed from the active stories directory. Its research can be repeated when the project is mature enough.
+This is an intentional exception to the normal publication threshold, not a claim that the project is finished. The book records the implementation boundary at master revision `916390409c02735f0ca2f1b40b298676633ab62f` (PR #241 merge, 2026-12-20), separates shipped behavior from open work, and must be refreshed after material changes. It does not certify deployed behavior, current accessibility, or production readiness. The earlier preliminary Observatory draft was removed from the active stories directory; its research was not treated as evidence for this book.
 
 ## Priority B: collaborative work and external contributions
 
@@ -83,7 +83,7 @@ Prefer a concise collection-level overview or grouped learning timeline over a f
 6. Collaborative repositories — contribution-first narratives backed by PR/commit evidence.
 7. Learning collections — concise summaries and timeline, not inflated standalone books.
 
-Mystify Observatory is intentionally omitted from this sequence until its agreed implementation threshold is met.
+Mystify Observatory has a development-stage research book for investigation preparation; it is not promoted as a completed or production-ready project.
 
 ## Inventory limitations
 

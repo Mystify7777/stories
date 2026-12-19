@@ -21,12 +21,13 @@ A curated, evidence-based library of technical books about the projects, enginee
 - [CyberShield](stories/cybershield/README.md) — a cybersecurity platform covering TrustScan, AI service boundaries, incident reporting, authentication, community moderation, and operational concerns.
 - [DevLens](stories/devlens/README.md) — a framework-agnostic diagnostics engine covering event capture, dispatch, retention, inspection, and session import.
 - [ShopStock: The Ledger Must Tell the Truth](stories/shopstock/README.md) — an offline-first stock register, immutable stock history, transactional inventory changes, synchronization boundaries, product metadata, and the trade-offs behind a small-shop workflow.
+- [Mystify Observatory: A Portfolio That Became an Observatory](stories/mystify-observatory/README.md) — a development-stage engineering book about the shared three-perspective portfolio, its application/window shell, project presentation, Explorer discovery, Engineer investigations, visitor-owned state, and adaptive chrome. **Draft source material for future investigations; not a claim that the Observatory is production-ready.**
 
 ### Project research
 
 - [Public repository inventory](docs/repository-inventory.md) — a discovery index and evidence-status tracker, not a substitute for individual project audits.
 
-The short-form [DevLens landing page](stories/devlens.md) points to the full engineering book. Focused AquaVeda incident stories are linked from the AquaVeda v2 book rather than duplicated there. Mystify Observatory remains excluded from the active story lineup while it is under development.
+The short-form [DevLens landing page](stories/devlens.md) points to the full engineering book. Focused AquaVeda incident stories are linked from the AquaVeda v2 book rather than duplicated there.
 
 ## Book standard
 
