@@ -60,10 +60,10 @@ The same philosophy governs this book. A feature is not described as complete be
 
 ## Evidence and limits
 
-- [Current product and implementation brief, v1.6](${base}/blob/master/docs/MYSTIFY_OBSERVATORY_CURRENT_BRIEF.md)
+- [Current product and implementation brief, v1.6](https://github.com/Mystify7777/Mystify/blob/master/docs/MYSTIFY_OBSERVATORY_CURRENT_BRIEF.md)
 - [Locked Observatory wireframes](https://github.com/Mystify7777/Mystify/blob/master/Observatory%20Core%20Docs/Observatory/Locked%20Wireframe%20_260602_232632.pdf)
-- [#144 — roadmap and owner decisions](${base}/issues/144)
-- [#174 — mode-aware project presentation](${base}/issues/174)
+- [#144 — roadmap and owner decisions](https://github.com/Mystify7777/Mystify/issues/144)
+- [#174 — mode-aware project presentation](https://github.com/Mystify7777/Mystify/issues/174)
 
 The brief at master is version 1.6, dated 15 December, and its embedded repository snapshot is older than the reviewed 20 December master. Its product decisions remain relevant, but its implementation snapshot must not be mistaken for the current code boundary. This book pins the later master revision separately.
 
