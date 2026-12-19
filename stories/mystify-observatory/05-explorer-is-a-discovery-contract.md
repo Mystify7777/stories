@@ -51,12 +51,12 @@ The correct outcome is not one equally long story for every project. Some projec
 
 ## Evidence and limits
 
-- [Issue #71 — practical Explorer experience](${base}/issues/71)
-- [Issue #200 — Explorer story coverage](${base}/issues/200)
-- [Issue #124 — Observatory Index world model](${base}/issues/124)
-- [Issue #125 — spatial sectors, nodes, and connections](${base}/issues/125)
-- [Issue #126 — node inspection and discovery state](${base}/issues/126)
-- [PR #138 — world model foundation](${base}/pull/138)
-- [PR #204 — Explorer project composition](${base}/pull/204)
+- [Issue #71 — practical Explorer experience](https://github.com/Mystify7777/Mystify/issues/71)
+- [Issue #200 — Explorer story coverage](https://github.com/Mystify7777/Mystify/issues/200)
+- [Issue #124 — Observatory Index world model](https://github.com/Mystify7777/Mystify/issues/124)
+- [Issue #125 — spatial sectors, nodes, and connections](https://github.com/Mystify7777/Mystify/issues/125)
+- [Issue #126 — node inspection and discovery state](https://github.com/Mystify7777/Mystify/issues/126)
+- [PR #138 — world model foundation](https://github.com/Mystify7777/Mystify/pull/138)
+- [PR #204 — Explorer project composition](https://github.com/Mystify7777/Mystify/pull/204)
 
 The world model's existence does not prove that the spatial Index UI is complete. The catalogue remains the reliable discovery path while the spatial layer is unfinished.
