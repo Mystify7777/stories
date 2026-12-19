@@ -76,13 +76,13 @@ The book is intentionally a development-stage record. Mystify itself is not yet 
 
 ## Related project issues
 
-- [#144 — Release roadmap](${base}/issues/144)
-- [#148 — Recruiter presentation and project stories](${base}/issues/148)
-- [#174 — Mode-aware project presentation](${base}/issues/174)
-- [#179 — Cross-project engineering philosophies](${base}/issues/179)
-- [#200 — Explorer story coverage](${base}/issues/200)
-- [#201 — Engineer investigation coverage](${base}/issues/201)
-- [#202 — Explorer and Engineer depth paths](${base}/issues/202)
-- [#203 — Genuine project screenshots](${base}/issues/203)
+- [#144 — Release roadmap](https://github.com/Mystify7777/Mystify/issues/144)
+- [#148 — Recruiter presentation and project stories](https://github.com/Mystify7777/Mystify/issues/148)
+- [#174 — Mode-aware project presentation](https://github.com/Mystify7777/Mystify/issues/174)
+- [#179 — Cross-project engineering philosophies](https://github.com/Mystify7777/Mystify/issues/179)
+- [#200 — Explorer story coverage](https://github.com/Mystify7777/Mystify/issues/200)
+- [#201 — Engineer investigation coverage](https://github.com/Mystify7777/Mystify/issues/201)
+- [#202 — Explorer and Engineer depth paths](https://github.com/Mystify7777/Mystify/issues/202)
+- [#203 — Genuine project screenshots](https://github.com/Mystify7777/Mystify/issues/203)
 
 [Back to the library](../../README.md)
