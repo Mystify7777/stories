@@ -12,7 +12,7 @@ The final stretch of the reviewed history includes three useful, distinct improv
 
 PR #239 added `useFillHeight` and adjusted the Certifications, Lab, Profile, and Projects app layouts. The hook measures available desktop window height, accounts for padding and the header row, and observes size changes. It leaves the existing content-sized mobile sheet behavior alone.
 
-The PR record reports focused DOM coverage for initial measurement, resize, minimum height, hidden-window behavior, and the non-desktop fallback. It also records a passing type-check and build, and a clean Prettier pass for the affected area. Those are historical PR-reported checks, not checks rerun for this book.
+The patch adds focused DOM coverage for initial measurement, resize, minimum height, hidden-window behavior, and the non-desktop fallback. This documentation pass did not rerun those tests, type-check, lint, or build.
 
 ### PR #240: a project can have more than one module map
 
