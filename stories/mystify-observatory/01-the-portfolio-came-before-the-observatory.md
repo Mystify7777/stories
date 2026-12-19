@@ -20,7 +20,7 @@ These are not three websites and not three databases. They are different present
 
 ## The Observatory metaphor has a job
 
-The locked wireframes show a visual language built around a dark, desktop-inspired observatory. Page 1 presents the opening identity sequence, a three-choice mode gateway, and the Recruiter dashboard. Pages 2–3 show the richer Recruiter, Explorer, and Engineer environments. Pages 4–7 expand the intended window manager, notifications, command palette, Explorer discovery, and Engine Room inspection surfaces.
+The locked wireframe PDF supplied with the project shows a visual language built around a dark, desktop-inspired observatory. Page 1 presents the opening identity sequence, a three-choice mode gateway, and the Recruiter dashboard. Pages 2–3 show the richer Recruiter, Explorer, and Engineer environments. Pages 4–7 expand the intended window manager, notifications, command palette, Explorer discovery, and Engine Room inspection surfaces.
 
 The visual references are ambitious, but the current product brief explicitly treats them as strong references rather than pixel-perfect contracts. The implementation rule is to preserve interactions that materially improve the experience and simplify or defer complexity when it blocks a useful release.
 
@@ -61,7 +61,6 @@ The same philosophy governs this book. A feature is not described as complete be
 ## Evidence and limits
 
 - [Current product and implementation brief, v1.6](https://github.com/Mystify7777/Mystify/blob/master/docs/MYSTIFY_OBSERVATORY_CURRENT_BRIEF.md)
-- [Locked Observatory wireframes](https://github.com/Mystify7777/Mystify/blob/master/Observatory%20Core%20Docs/Observatory/Locked%20Wireframe%20_260602_232632.pdf)
 - [#144 — roadmap and owner decisions](https://github.com/Mystify7777/Mystify/issues/144)
 - [#174 — mode-aware project presentation](https://github.com/Mystify7777/Mystify/issues/174)
 
