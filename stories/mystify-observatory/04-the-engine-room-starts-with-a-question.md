@@ -75,11 +75,11 @@ The map is not a substitute for evidence links. It is a second navigation aid th
 
 ## Evidence and limits
 
-- [Issue #179 — cross-project engineering philosophies](${base}/issues/179)
-- [Issue #201 — expand investigation coverage](${base}/issues/201)
-- [PR #205 — question-led themes and project/question navigation](${base}/pull/205)
-- [PR #235 — cited files on the module map](${base}/pull/235)
-- [PR #240 — multiple module maps and DevLens drill-down](${base}/pull/240)
-- [Theme source](${base}/blob/master/src/features/engineer/engine-room/themes/content.ts)
+- [Issue #179 — cross-project engineering philosophies](https://github.com/Mystify7777/Mystify/issues/179)
+- [Issue #201 — expand investigation coverage](https://github.com/Mystify7777/Mystify/issues/201)
+- [PR #205 — question-led themes and project/question navigation](https://github.com/Mystify7777/Mystify/pull/205)
+- [PR #235 — cited files on the module map](https://github.com/Mystify7777/Mystify/pull/235)
+- [PR #240 — multiple module maps and DevLens drill-down](https://github.com/Mystify7777/Mystify/pull/240)
+- [Theme source](https://github.com/Mystify7777/Mystify/blob/master/src/features/engineer/engine-room/themes/content.ts)
 
 Issue #179 is closed after the initial philosophy-led structure landed. Issue #201 remains open because its explicit portfolio-wide coverage audit was not included in PR #205. The current theme list is a useful start, not proof that every eligible project has been reviewed or that every investigation has complete source coverage.
