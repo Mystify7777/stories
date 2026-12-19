@@ -52,12 +52,12 @@ This boundary also prevents a giant conditional from becoming the only way to ad
 
 ## Evidence and limits
 
-- [PR #121 — preserve mode-restricted windows](${base}/pull/121)
-- [PR #235 — cited-file map navigation](${base}/pull/235)
-- [PR #240 — multi-map support and DevLens panel drill-down](${base}/pull/240)
-- [Current Mystify shell module map](${base}/blob/master/src/features/engineer/engine-room/module-map/content/mystify-shell.ts)
-- [App contract](${base}/blob/master/src/components/shell/apps/contract.ts)
-- [Window manager](${base}/blob/master/src/components/shell/window-manager.tsx)
-- [Window geometry](${base}/blob/master/src/components/shell/window-geometry.ts)
+- [PR #121 — preserve mode-restricted windows](https://github.com/Mystify7777/Mystify/pull/121)
+- [PR #235 — cited-file map navigation](https://github.com/Mystify7777/Mystify/pull/235)
+- [PR #240 — multi-map support and DevLens panel drill-down](https://github.com/Mystify7777/Mystify/pull/240)
+- [Current Mystify shell module map](https://github.com/Mystify7777/Mystify/blob/master/src/features/engineer/engine-room/module-map/content/mystify-shell.ts)
+- [App contract](https://github.com/Mystify7777/Mystify/blob/master/src/components/shell/apps/contract.ts)
+- [Window manager](https://github.com/Mystify7777/Mystify/blob/master/src/components/shell/window-manager.tsx)
+- [Window geometry](https://github.com/Mystify7777/Mystify/blob/master/src/components/shell/window-geometry.ts)
 
 The map is a selected slice, not a complete architecture inventory. It documents static import relationships at the pinned revision and does not prove runtime behavior, performance, or every possible interaction. The current map's source comment pins its inspected files to the PR #235 merge revision `baf8030c2783d234d51378b77ccbbce22933f6e1`.
