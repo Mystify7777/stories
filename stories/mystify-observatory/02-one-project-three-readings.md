@@ -63,12 +63,12 @@ The project integration and navigation work in #58 was closed after the coordina
 
 ## Evidence and limits
 
-- [Issue #58 — shared project integration and navigation](${base}/issues/58)
-- [Issue #174 — mode-aware presentation plan](${base}/issues/174)
-- [PR #195 — shared detail and actions](${base}/pull/195)
-- [PR #199 — Recruiter composition](${base}/pull/199)
-- [PR #204 — Explorer composition](${base}/pull/204)
-- [PR #205 — Engineer question-led themes](${base}/pull/205)
-- [PR #210 — Engine Room question handling/navigation persistence](${base}/pull/210)
+- [Issue #58 — shared project integration and navigation](https://github.com/Mystify7777/Mystify/issues/58)
+- [Issue #174 — mode-aware presentation plan](https://github.com/Mystify7777/Mystify/issues/174)
+- [PR #195 — shared detail and actions](https://github.com/Mystify7777/Mystify/pull/195)
+- [PR #199 — Recruiter composition](https://github.com/Mystify7777/Mystify/pull/199)
+- [PR #204 — Explorer composition](https://github.com/Mystify7777/Mystify/pull/204)
+- [PR #205 — Engineer question-led themes](https://github.com/Mystify7777/Mystify/pull/205)
+- [PR #210 — Engine Room question handling/navigation persistence](https://github.com/Mystify7777/Mystify/pull/210)
 
 The existence of the shared contract does not prove that every project has complete content, screenshots, a verified public destination, or a relevant investigation. Those gaps are tracked separately rather than filled with generic placeholder links.
