@@ -37,6 +37,8 @@ This writing pass inspected repository files and PR/issue records. It did **not*
 7. [The shell must get out of the way](07-the-shell-must-get-out-of-the-way.md)
 8. [What the current master does and does not prove](08-what-current-master-does-and-does-not-prove.md)
 9. [Investigation coverage and the next useful questions](09-investigation-coverage-and-next-useful-questions.md)
+10. [The visitor owns the state](10-the-visitor-owns-the-state.md)
+11. [A map you can check](11-a-map-you-can-check.md)
 
 ## System at a glance
 
