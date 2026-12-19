@@ -62,19 +62,7 @@ Potential evidence:
 
 The investigation should distinguish preserved React state and geometry from persisted browser state. Those are different mechanisms.
 
-### 3. The visitor owns the Observatory state
-
-**Question:** What should a portfolio remember, and what must an explicit reset actually forget?
-
-Potential evidence:
-- `VISITOR_STORAGE_KEYS`.
-- `resetObservatory()` and `resetVisitorMemory()`.
-- `docs/visitor-state.md`.
-- The separate context-menu `hardReset` path documented as a remaining inconsistency.
-
-This could become a useful investigation in state ownership and reset semantics, provided the known mismatch is either corrected or kept visible.
-
-### 4. A shell that makes room without losing its controls
+### 3. A shell that makes room without losing its controls
 
 **Question:** How can the shell yield viewport space to a window while preserving a reliable way to recover navigation?
 
