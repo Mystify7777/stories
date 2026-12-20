@@ -17,7 +17,7 @@ These repositories contain substantial applications or reusable engineering syst
 | [HaloTask Pro](https://github.com/Mystify7777/Halotask-Pro) | Offline-first productivity application | Chapter-based book exists in [stories/halotask-pro/](../stories/halotask-pro/README.md), including chapters 11–18 added December 10. Historical test/CI claims are attributed to project evidence; current production behavior and remaining concurrency questions are not generalized beyond that evidence. |
 | [CyberShield](https://github.com/Mystify7777/CyberShield) | Cybersecurity and trust-analysis platform | Chapter-based draft exists in [stories/cybershield/](../stories/cybershield/README.md). Planned TrustScan worker/Redis queue and verification gaps remain labeled as such; fresh end-to-end review is still needed before publication. |
 | [ShopStock](https://github.com/Mystify7777/shopstock) | Offline-first small-shop inventory application | 13-chapter engineering book exists in [stories/shopstock/](../stories/shopstock/README.md), added December 10. It distinguishes shipped behavior from open inbound-sync, recovery, and expiry-lot work. |
-| [StockSphere](https://github.com/Mystify7777/StockSphere) | Multi-tenant inventory platform | Java/Spring backend, frontend, and docs. Verify implemented inventory, tenant boundaries, API, tests, and deployment before drafting. |
+| [StockSphere](https://github.com/Mystify7777/StockSphere) | Multi-tenant inventory platform | 10-chapter engineering book exists in [stories/stocksphere/](../stories/stocksphere/README.md), pinned to source revision `12a9d85` (2026-08-08). It separates README claims (marketplace, inquiries, notifications, role-based access) from the implemented source, covers owner-scoped tenancy, the stock-movement ledger, the transfer and its five tests, configuration safety, and cold-start handling. The review covered source, test definitions, CI configuration and history. It did not verify a passing build or a live deployment. |
 | [SafeTap](https://github.com/Mystify7777/SafeTap) | QR-based emergency response PWA | README describes the product concept. Verify what is implemented versus proposed, especially AI and live-response behavior. |
 | [Components](https://github.com/Mystify7777/Components) | Reusable React components / monorepo | Has apps, packages, design-system rules, and workspace configuration. Inspect package boundaries and actual component maturity. |
 | [Stardust Typer](https://github.com/Mystify7777/Stardust-Typer) | React arcade typing game | README and planning files exist. Verify gameplay, online leaderboard claims, and current completeness. |
@@ -78,7 +78,7 @@ Prefer a concise collection-level overview or grouped learning timeline over a f
 1. AquaVeda v2 — expand and review the new book against source history; resolve the remaining AquaVeda/AquaVeda2 lineage question separately.
 2. DevLens — review the existing chapter-based draft against current source and verification evidence.
 3. CyberShield — fresh TrustScan, service-boundary, and end-to-end verification.
-4. StockSphere — verify implementation and tenant boundaries before drafting.
+4. StockSphere — the book covers the source. Run its tests and verify the live deployments before drawing conclusions about runtime behavior.
 5. SafeTap, Components, and Stardust Typer — after implementation-status verification.
 6. Collaborative repositories — contribution-first narratives backed by PR/commit evidence.
 7. Learning collections — concise summaries and timeline, not inflated standalone books.
