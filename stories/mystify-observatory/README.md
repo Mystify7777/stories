@@ -39,6 +39,10 @@ This writing pass inspected repository files and PR/issue records. It did **not*
 9. [Investigation coverage and the next useful questions](09-investigation-coverage-and-next-useful-questions.md)
 10. [The visitor owns the state](10-the-visitor-owns-the-state.md)
 11. [A map you can check](11-a-map-you-can-check.md)
+12. [The portfolio is not release-ready yet](12-the-portfolio-is-not-release-ready-yet.md)
+13. [The investigations we have not written](13-the-investigations-we-have-not-written.md)
+14. [The Observatory Index is not the catalogue](14-the-observatory-index-is-not-the-catalogue.md)
+15. [Deferred by design](15-deferred-by-design.md)
 
 ## System at a glance
 
@@ -86,5 +90,11 @@ The book is intentionally a development-stage record. Mystify itself is not yet 
 - [#201 — Engineer investigation coverage](https://github.com/Mystify7777/Mystify/issues/201)
 - [#202 — Explorer and Engineer depth paths](https://github.com/Mystify7777/Mystify/issues/202)
 - [#203 — Genuine project screenshots](https://github.com/Mystify7777/Mystify/issues/203)
+- [#123 — Observatory Index completion](https://github.com/Mystify7777/Mystify/issues/123)
+- [#125 — Spatial Index rendering](https://github.com/Mystify7777/Mystify/issues/125)
+- [#126 — Node inspection and discovery state](https://github.com/Mystify7777/Mystify/issues/126)
+- [#73 — Production contact delivery](https://github.com/Mystify7777/Mystify/issues/73)
+- [#94 — Integrated responsive and accessibility review](https://github.com/Mystify7777/Mystify/issues/94)
+- [#19 — Production deployment and readiness](https://github.com/Mystify7777/Mystify/issues/19)
 
 [Back to the library](../../README.md)
