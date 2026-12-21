@@ -26,6 +26,7 @@ This book follows the public repository's implementation, tests, documentation, 
 16. [The Page That Belonged to Another Project](16-the-page-that-belonged-to-another-project.md)
 17. [When Retrying an Email Would Be Wrong](17-when-retrying-an-email-would-be-wrong.md)
 18. [The Server Had to Prove It Was Awake](18-the-server-had-to-prove-it-was-awake.md)
+19. [Before the Queue, There Was a Checklist](19-before-the-queue-there-was-a-checklist.md)
 
 ## Architecture at a glance
 
@@ -77,7 +78,7 @@ flowchart TD
 
 ## The central thread
 
-The chapters follow one recurring problem: local intent must survive the gap between what a user does and what a server can confirm. The newer chapters extend that question across completion events, transactional local persistence, bounded reward timestamps, project membership, assignment state, cross-project UI races, external delivery, and backend readiness. Personal productivity and collaborative projects now share a product, but they do not share every data owner or consistency guarantee.
+The chapters follow one recurring problem: local intent must survive the gap between what a user does and what a server can confirm. The final chapter traces the product's documented path from its Codeveda-era standalone predecessor to the current offline-capable, collaborative application, while marking the chronology the repositories cannot establish. The newer chapters extend that question across completion events, transactional local persistence, bounded reward timestamps, project membership, assignment state, cross-project UI races, external delivery, and backend readiness. Personal productivity and collaborative projects now share a product, but they do not share every data owner or consistency guarantee.
 
 ---
 
